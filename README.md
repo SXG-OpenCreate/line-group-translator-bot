@@ -43,4 +43,4 @@
 
 ---
 
-開發者：SXG-OpenCreate
+開發者：Chris
